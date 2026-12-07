@@ -1,0 +1,6 @@
+# Part A · ReservationProcessor design evaluation
+
+1. **Low cohesion.** A change to the faculty discount, a change to the confirmation layout, and a change to the storage format all require editing `processReservation()`. Its responsibilities include pricing, display, persistence, and notification, each of which can evolve independently.
+2. **Exposed representation.** All six reservation fields are public and independently mutable. A caller can replace the facility type while retaining the previous facility name, or change the number of hours between processing calls. The class provides no stable object representing the reservation being priced and recorded.
+3. **Business rules tied to type codes.** The method interprets raw strings to select both the hourly rate and the requester discount. Adding a facility category requires editing the same method that opens the file and prints the confirmation. The two pricing decisions vary independently, yet neither has its own operation.
+4. **Concrete infrastructure dependencies.** The processor instantiates a file writer for a fixed path, prints directly to the console, and reads the system clock. Testing a discount through the public operation therefore also appends a real record and emits time-dependent output. Substituting a different record store or notification channel requires changing the processor.
