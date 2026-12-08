@@ -8,9 +8,15 @@
 
 **Class:** Facility
 
-**Responsibilities:** Associate the facility name with its hourly rate. The initial facility catalog assigns 50 to classrooms, 100 to conference rooms, and 250 to auditoriums. Reject unsupported facility types when resolving a facility.
+**Responsibilities:** Keep the facility name and its quoted hourly rate together for this booking. Supply the name for confirmation and storage and the rate for pricing.
 
 **Collaborators:** None
+
+**Class:** FacilityCatalog
+
+**Responsibilities:** Own the hourly rate table: CLASSROOM costs $50, CONFERENCE_ROOM costs $100, and AUDITORIUM costs $250. Given a facility name and type, look up the type and return a Facility with that name and rate. For an unknown type, throw IllegalArgumentException with the message "Unsupported facility type".
+
+**Collaborators:** Facility
 
 **Class:** Requester
 
@@ -32,9 +38,9 @@
 
 **Class:** ReservationService
 
-**Responsibilities:** Coordinate processing. Compute the price once, show the confirmation, append the record, request notification, then report the processing time using an injected clock. If saving raises an I/O error, report it and continue as the original does.
+**Responsibilities:** Ask FacilityCatalog to resolve the requested facility by name and type. Create a Reservation using that facility, the requester, and the requested hours. Ask ReservationPricer for the price once, show the confirmation, append the record, request notification, then report the processing time using an injected clock. If saving raises an I/O error, report it and continue as the original does.
 
-**Collaborators:** Reservation, ReservationPricer, ConfirmationOutput, ReservationRepository, ConfirmationNotifier, Clock
+**Collaborators:** FacilityCatalog, Reservation, Requester, ReservationPricer, ConfirmationOutput, ReservationRepository, ConfirmationNotifier, Clock
 
 **Class:** ConfirmationOutput
 

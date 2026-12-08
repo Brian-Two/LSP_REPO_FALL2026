@@ -26,3 +26,15 @@
 > [Download the code, tests, written answers, and references](/workspace/Final_Exam_Q1-Q3.zip)
 >
 > Question 4 remains for you to write independently. The exam asks for your personal reflection on your classroom discussions and experience. The files are packaged locally for you to submit to your GitHub repository.
+
+## Follow-up on the facility catalog
+
+Codex identified an ambiguity in the CRC cards during the rubric review: the justification assigned rate changes to a facility catalog that had no card. At the student's request, Codex revised design.md and justification.md to document the catalog, its caller, and how its rate reaches the pricing calculation.
+
+**User**
+
+> can ut fix whatever is causing 3 to be 18/20
+
+**Codex**
+
+> I’ll check the submitted CRC cards and revise the Question 3 documents so they clearly show who owns the facility rates and how a reservation gets its rate.
