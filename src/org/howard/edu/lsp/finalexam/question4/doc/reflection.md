@@ -4,7 +4,7 @@ because of the opportunity it offers. Having a computer science degree allows me
 
 because I started to see computer science as becoming more and more
 
-obsolete, especially the things that we learn in class, especially also
+obsolete, especially the things that I learn in classes that do not pertain to software engineering in the field im going into (education, content creation, etc.) , especially also
 
 because I learned computer science in high school, so some of the
 
