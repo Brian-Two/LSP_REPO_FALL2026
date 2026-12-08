@@ -40,7 +40,7 @@ would have to be in a concentrated either machine learning or
 
 artificial intelligence or mathematics, and I wouldn't do computer
 
-science again. I really don't see how the material we're learning is
+science again. I really don't see how some of the material I'm learning (like computer networks) is
 
 relevant to what I want to do, and that what I want to do is more so
 
@@ -70,11 +70,11 @@ completely disengaged because it's not something that I really even will need as
 
 really just a degree right now. I'm interested to see where the
 
-computer science degree goes, but if for the question, if AI is
+computer science degree goes, but for the question, 'if AI is
 
 automating or is doing everything, why do I still have a computer
 
-science degree? That is my response. I would really encourage anyone
+science degree?' That is my response. I would really encourage anyone
 
 going into computer science to like build their own things, to build up
 
@@ -86,7 +86,7 @@ They're more so impressed with what you're doing outside the class.
 
 Again, I would also agree that my perspective is a little naive because
 
-I'm just graduated. I don't really know what the effects of how I
+I've just graduated. I don't really know what the effects of how I
 
 approach my degree will look like in the next 3 years, considering I
 
