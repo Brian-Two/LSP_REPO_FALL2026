@@ -2,6 +2,8 @@
 
 **Course material.** Howard University, CSCI 363: Large Scale Programming, Fall 2026 Final Exam, December 7, 2026, Question 1. Supplied by the user.
 
+[Shared AI conversation](https://chatgpt.com/s/cx_6b1754750d388191994b5d3a3c9d5d3e)
+
 **AI assistance.** OpenAI Codex produced the written answer and the implementation and JUnit tests. The user-facing conversation is transcribed below. The accompanying files contain the generated work.
 
 **User** (attached file: Final_Exam)
